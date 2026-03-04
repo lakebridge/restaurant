@@ -7,7 +7,7 @@ export default function loadHome() {
     wrapper.classList.add("home");
 
     const header = document.createElement("h1");
-    header.classList.add("header");
+    // header.classList.add("header");
     header.textContent("Welcome to lakeBridge Restaurant");
 
     const img = document.createElement("img");

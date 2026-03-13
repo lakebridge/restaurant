@@ -6,11 +6,18 @@ body {
   padding: 24px;
 }
 
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
 .home {
   max-width: 720px;
   margin: 0 auto;
   display: grid;
   gap: 16px;
+  justify-self: center;
 }
 
 .hero {
@@ -18,4 +25,8 @@ body {
   height: 320px;
   object-fit: cover;
   border-radius: 12px;
+}
+
+p, h1 {
+    text-align: center;
 }

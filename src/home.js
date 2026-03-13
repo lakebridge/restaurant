@@ -1,14 +1,14 @@
 export default function loadHome() {
 
     const home = document.querySelector('#content');
-    home.textContent('');
+    home.textContent = "";
 
     const wrapper = document.createElement("div");
     wrapper.classList.add("home");
 
     const header = document.createElement("h1");
     // header.classList.add("header");
-    header.textContent("Welcome to lakeBridge Restaurant");
+    header.textContent = "Welcome to lakeBridge Restaurant" ;
 
     const img = document.createElement("img");
     img.src = "https://atcorfu.com/wp-content/uploads/2021/10/kaizer-bridge-restaurant-1170x400.jpg";

@@ -4,13 +4,16 @@
   "description": "third project in the js course of the jspath - webpack and npm",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "webpack serve --open --mode development",
+    "build": "webpack --mode production"
   },
   "keywords": [],
   "author": "lakebridge",
   "license": "ISC",
   "devDependencies": {
     "css-loader": "^7.1.4",
+    "html-loader": "^5.1.0",
     "html-webpack-plugin": "^5.6.6",
     "style-loader": "^4.0.0",
     "webpack": "^5.105.4",
